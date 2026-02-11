@@ -6,16 +6,17 @@ A simple and interactive Virtual Dice Roller built using Python and Streamlit.
 
 #### Technologies Used
 
-Python
+ - Python
 
-Streamlit
+ - Streamlit
 
-Random Module
+ - Random Module
 
-Unicode characters
+ - Unicode characters
 
 #### How to Run the Project?
 pip install streamlit
+
 streamlit run virtual_dice.py
 
 #### Interface
